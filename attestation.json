@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.neonrush",
   "repo": "NDesumeur/neodex-plugin-neonrush",
-  "version": "2.1.0",
-  "sha256": "72c7b4b3f035c1388261abb2b434bb3eaaa929f2f8bfc8c825277f0b7bbcac92",
-  "approvedAt": "2026-11-25T17:16:44.696Z",
+  "version": "2.1.1",
+  "sha256": "d9cdef846fc46ab5814601d12cb73835e942f7b25cf79db4c802e8f46e6040aa",
+  "approvedAt": "2026-12-03T13:21:55.403Z",
   "neobase": ">=4.0.0",
-  "signature": "hpW8UamkMdIUDakO7CyjeLUsUhUsMH3rePaHwBL44DAemeiSuX3+AiKOHyZsz22bDmi9yCwl34OQofTJnFviAQ=="
+  "signature": "s5ZYKOZ2qW/+GxGDGXRvuBFJuNi4xBmwPuLi8BEZKGyMacLFrkIbtY5dvlYcEIeDd7Mq+M26067J9tfuxC3zBw=="
 }
