@@ -1,7 +1,7 @@
 {
   "id": "neodex.neonrush",
   "name": "Néon Rush",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "author": "NDesumeur",
   "description": "Course sans fin sur une autoroute synthwave à trois voies, sous un grand soleil rayé : saute les lasers, glisse sous les barres, change de voie devant les camions (certains foncent vers toi). Les obstacles arrivent sur le temps de la musique synthwave. Trois missions à la fois qui font monter ton multiplicateur de score ; bonus aimant, jetpack et pièces ×2 ; une chasse aux lettres chaque jour ; cinq personnages et quatre planches, chacun avec son pouvoir, à acheter avec tes pièces ; clavier, souris ou glissé au doigt ; plein écran.",
   "icon": "icon.png",
@@ -71,7 +71,8 @@
       "id": "score",
       "nom": "Meilleur score",
       "sens": "haut",
-      "format": "nombre"
+      "format": "nombre",
+      "mondial": true
     },
     {
       "id": "pieces",
